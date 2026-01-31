@@ -1,0 +1,133 @@
+
+.navbar-logo {
+    height : 40px ;
+    width : 70px;
+}
+
+#nav-item-1 {
+    font-family: "roboto";
+    font-size : 22px;
+    color: black;
+}
+
+#nav-item-2 {
+    font-family: "roboto";
+    font-size : 22px;
+    color: black;
+}
+
+#nav-item-3 {
+    font-family: "roboto";
+    font-size : 22px;
+    color : black;
+}
+
+#nav-item-4 {
+    font-family: "roboto";
+    font-size : 22px;
+    color : black;
+} 
+
+.banner-background-container {
+   
+    background-image : url("https://res.cloudinary.com/ddw8czl9h/image/upload/v1769162593/sk-Q6sRAxsAX68-unsplash_jl6as2.jpg") ;
+    background-size: cover;
+    height : 100vh;
+    
+}
+
+.banner-heading {
+    color : #e3c1a7;
+    font-size : 60px ;
+    font-family: "roboto";
+   
+    
+}
+.banner-paragraph {
+    color : #e3c1a7;
+    font-size: 20px;
+    font-family: "roboto";
+}  
+
+.banner-btn {
+    height : 45px;
+    width : 130px;
+    background-color: lightgray;
+    color : black;
+    font-family: "roboto";
+    border-width : 0px ;
+    border-radius : 8px ;
+
+}
+.wcu-container {
+    background-color:rgb(220, 233, 231);
+}
+.chooseus-heading {
+    font-family: "roboto";
+    font-size : 30px;
+    color : rgb(105, 122, 123);
+    font-weight :600;
+ 
+}
+.safetycard{
+border-width:2px;
+border-radius :5px;
+border-color:rgb(184, 228, 232) ;
+border-style : solid;
+width : 180px;
+padding-left: 17px ;
+margin-top : 5px;
+
+}
+.safety-img {
+    height : 150px;
+    width : 150px;
+}
+.safety-heading {
+    font-family: "roboto";
+    color : rgb(152, 169, 212) ;
+    font-size: 25px;
+    font-weight: 600;
+    margin-left : 10px;
+}
+.safety-description{
+    font-family: "roboto";
+    color : rgb(70, 90, 94) ;
+    font-size: 10pxpx;
+    width : 150px
+}
+.package-bg-container {
+     background-color:rgb(225, 234, 185);
+}
+.package-card-heading{
+    font-family: "roboto";
+    color : rgb(61, 66, 82) ;
+    font-size: 30px;
+    font-weight: 600;
+}
+.package-card-para{
+    font-family: "roboto";
+    color : rgb(70, 90, 94) ;
+    font-size: 10pxpx;
+    width : 150px
+}
+.ooty-card {
+    border-width:1px;
+    border-radius :5px;
+    border-color:rgb(173, 174, 174) ;
+    border-style : solid;
+    width : 250px;
+    padding-left: 17px ;
+    margin-top : 5px;
+    shadow:10px;
+}
+.package-card-img {
+    width : 200px;
+}
+.package-main-heading {
+    font-family: "roboto";
+    font-size : 30px;
+    color : rgb(105, 122, 123);
+    font-weight :600;
+
+}
